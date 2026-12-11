@@ -1,5 +1,22 @@
 [
     {
+        "26.4.1-rc-1": {
+            "downloads": {
+                "client": {
+                    "sha1": "169b30caec84b2da9e35823b8af610f2ef840bd7",
+                    "size": 42626813,
+                    "url": "https://piston-data.mojang.com/v1/objects/169b30caec84b2da9e35823b8af610f2ef840bd7/client.jar"
+                },
+                "server": {
+                    "sha1": "3421d558ac681505722d22bead7ce1d317265e54",
+                    "size": 64186880,
+                    "url": "https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar"
+                }
+            },
+            "java_version": 25
+        }
+    },
+    {
         "26.4": {
             "downloads": {
                 "client": {
